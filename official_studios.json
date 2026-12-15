@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-14T19:53:23.699887+00:00",
+  "checked_at": "2026-12-15T23:39:31.575215+00:00",
   "source": "https://www.arthurmurray.com/locations/",
-  "count": 332,
+  "count": 333,
   "counts": {
     "United States": 262,
     "Canada": 21,
-    "International": 49
+    "International": 50
   },
   "studios": [
     {
@@ -420,6 +420,13 @@
       "address": "Carretera A Queretaro Km 3.5, San Miguel De Allende Guanajuato 37897 Mexico",
       "region": "International",
       "url": "https://www.arthurmurray.com/studios/san-miguel-de-allende/"
+    },
+    {
+      "id": "1a236005ef40d180",
+      "name": "Shopping Cart ( 0 Items )",
+      "address": "Your cart is empty. Continue Shopping Total $0.00 Go to Checkout",
+      "region": "International",
+      "url": "https://www.arthurmurray.com/shop/"
     },
     {
       "id": "b9a1fa435eff63cc",
